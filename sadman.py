@@ -1,0 +1,7 @@
+print("I wake up at 1 pm.")
+print("I take shower and brush my teeth.")
+print("I take both my breakfast and lunch at the same time.")
+print("I then play football for more than an hour.")
+print("After that I go to coaching at 4 pm and come back at home at 8 pm.")
+print("Then I pray and play games.")
+print("After that I I do my homework, take my dinner, brush my teeth and go to sleep for another long 13 hours.")
